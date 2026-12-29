@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #1f2933;
+  background: #f7f5f0;
+}
+
+.hero {
+  min-height: 80vh;
+  padding: 8rem 1.5rem;
+  text-align: center;
+  color: white;
+  background: #14532d;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.25rem, 6vw, 4.25rem);
+  line-height: 1.1;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  border-radius: 0.75rem;
+  color: white;
+  background: #b45309;
+  text-decoration: none;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 2rem;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+.card {
+  min-height: 16rem;
+  padding: 2rem;
+  background: white;
+  border-radius: 1rem;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.how {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+.book {
+  padding: 6rem 1.5rem;
+  text-align: center;
+  color: white;
+  background: #14532d;
+}
+
+.progress {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  width: 100%;
+  height: 6px;
+  background: #d97706;
+  transform-origin: left;
+}
+
+@keyframes grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@supports ((animation-timeline: view()) and (animation-range: entry)) {
+  @media (prefers-reduced-motion: no-preference) {
+    .progress {
+      display: block;
+      animation: grow 1ms linear both;
+      animation-timeline: scroll(root);
+    }
+    .card {
+      animation: rise 1ms linear both;
+      animation-timeline: view();
+      animation-range: entry;
+    }
+  }
+}
