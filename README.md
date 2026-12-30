@@ -2,21 +2,27 @@
 
 Build a landing page with a reading progress bar and cards that fade in on scroll, using only CSS. You'll also learn why a scroll animation can stop working when every line looks correct, and how to fix it.
 
+**[Watch the video on YouTube](https://www.youtube.com/watch?v=e2BALoCYsQo)**
+
+**[Open the live demo](https://harpreetpanesar.github.io/css-scroll-animation-without-javascript/)**
+
 ## What you need
 
-- A browser with CSS scroll-driven animations: Chrome or Edge 115 or newer, or Safari 26 or newer
 - Git, to clone the repository
+- A browser with CSS scroll-driven animations, such as Chrome 115, Edge 115 or Safari 26, or newer
 
 ## Run it
 
-Clone the repository and go into its folder:
+Clone the repository and go into the folder:
 
 ```bash
 git clone https://github.com/harpreetpanesar/css-scroll-animation-without-javascript.git
 cd css-scroll-animation-without-javascript
 ```
 
-Then open `index.html` in your browser. Double-click the file, or use the terminal on macOS:
+Then open `index.html` in your browser. There is nothing to install or build. You can double-click the file, or use the terminal.
+
+On macOS:
 
 ```bash
 open index.html
@@ -28,11 +34,15 @@ On Linux:
 xdg-open index.html
 ```
 
-There is nothing to install or build, and you do not need a local server.
+On Windows, in PowerShell or the Command Prompt:
 
-Scroll down the page. An orange progress bar grows across the top, and each service card fades in and moves up as it enters the screen. Scroll back up and both run in reverse.
+```bash
+start index.html
+```
 
-If nothing moves, check whether reduced motion is turned on in your system settings. With that setting on, or in a browser without support for these animations, the page shows all its content without animation and without the progress bar.
+Scroll down the page. An orange progress bar grows across the top, and each card fades in and rises as it enters the screen. Scroll back up and both run in reverse.
+
+If nothing moves, check whether reduced motion is turned on in your system settings, and whether your browser supports scroll-driven animations. In both cases the page stays complete and readable, just without the bar and the card animation.
 
 ## Questions and problems
 
